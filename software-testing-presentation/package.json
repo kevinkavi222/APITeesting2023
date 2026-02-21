@@ -3,9 +3,9 @@
   "version": "1.0.0",
   "description": "Course slide deck project for Software Testing",
   "scripts": {
-    "build:pptx": "marp slides/software-testing-course.md --pptx -o dist/software-testing-course.pptx",
-    "build:html": "marp slides/software-testing-course.md -o dist/software-testing-course.html",
-    "build:pdf": "marp slides/software-testing-course.md --pdf -o dist/software-testing-course.pdf"
+    "build:pptx": "marp --no-stdin slides/software-testing-course.md --pptx -o dist/software-testing-course.pptx",
+    "build:html": "marp --no-stdin slides/software-testing-course.md -o dist/software-testing-course.html",
+    "build:pdf": "marp --no-stdin slides/software-testing-course.md --pdf -o dist/software-testing-course.pdf"
   },
   "keywords": [],
   "author": "",
