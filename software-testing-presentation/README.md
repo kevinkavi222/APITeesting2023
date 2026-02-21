@@ -1,10 +1,21 @@
-# Software Testing Course Presentation
+# Software Testing - Complete Professional Programme
 
-Starter project for creating and maintaining a Software Testing course PowerPoint deck.
+Professional training presentation project for:
+
+**Muchuo's Centre For Training and Development**  
+Instructor: **Kevin K.**
+
+This deck is designed as a commercial-grade instructor-led programme with:
+
+- Branded visual theme (navy + gold)
+- Structured module flow (manual + automation tracks)
+- Workflow diagrams and practical lab content
+- Presenter notes on every slide
+- Ready-to-export PowerPoint, PDF, and HTML outputs
 
 ## Project structure
 
-- `slides/software-testing-course.md` - source slides in Markdown
+- `slides/software-testing-course.md` - branded master slide source
 - `dist/` - generated output files (`.pptx`, `.pdf`, `.html`)
 - `package.json` - build scripts and tool dependencies
 
@@ -33,4 +44,9 @@ npm run build:html
 
 ## Customize
 
-Edit `slides/software-testing-course.md` to update topics, examples, diagrams, and assignments.
+Edit `slides/software-testing-course.md` to update:
+
+- Instructor identity and organization details
+- Module depth and cohort timeline
+- Tool screenshots placeholders
+- Lab assignments and capstone criteria
