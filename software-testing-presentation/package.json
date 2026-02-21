@@ -1,0 +1,17 @@
+{
+  "name": "software-testing-presentation",
+  "version": "1.0.0",
+  "description": "Course slide deck project for Software Testing",
+  "scripts": {
+    "build:pptx": "marp --no-stdin slides/software-testing-course.md --pptx -o dist/software-testing-course.pptx",
+    "build:html": "marp --no-stdin slides/software-testing-course.md -o dist/software-testing-course.html",
+    "build:pdf": "marp --no-stdin slides/software-testing-course.md --pdf -o dist/software-testing-course.pdf"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@marp-team/marp-cli": "^4.2.3"
+  },
+  "private": true
+}
